@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Form 📝</title>
+
+
+<style>
+    body {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        min-height: 100vh;
+    }
+
+    #frm2 {
+        margin-top: 25px;
+    }
+
+    table {
+        border-collapse: collapse;
+    }
+
+    th, td {
+        padding: 8px;
+    }
+    #btnsave {
+        
+        background-color: aqua;
+        color: white;
+        width: 250px;
+    }
+    #btndel {
+        background-color: red;
+        color:white;
+    }
+</style>
+
+
+</head>
+
+<body>
+
+
+<div id="one">
+
+    <h2>Student Form</h2>
+
+    <form id="frm1">
+
+        <table border="2">
+
+            <tr>
+                <th>
+                    Name:
+                    <input type="text" id="name" placeholder="Enter name">
+                </th>
+            </tr>
+
+            <tr>
+                <th>
+                    Age:
+                    <input type="number" id="age" placeholder="Enter Age">
+                </th>
+            </tr>
+
+            <tr>
+                <th>
+                    <label>Gender:</label>
+
+                    <input type="radio" name="Gender" value="Male" id="male">
+                    <label for="male">Male</label>
+
+                    <input type="radio" name="Gender" value="Female" id="female">
+                    <label for="female">Female</label>
+                </th>
+            </tr>
+
+            <tr>
+                <td>
+                    <label for="course">Course:</label>
+
+                    <select id="course">
+                        <option>Java Script</option>
+                        <option>Core Java</option>
+                        <option>Data Structure</option>
+                        <option>Operating System</option>
+                    </select>
+                </td>
+            </tr>
+
+            <tr>
+                <td>
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" placeholder="Enter Email">
+                </td>
+            </tr>
+
+            <tr>
+                <td>
+                    <button id="btnsave" type="button" onclick="save()">Save</button>
+                </td>
+            </tr>
+
+        </table>
+
+    </form>
+
+    <form id="frm2">
+
+        <table id="tbl2" border="2">
+
+            <tr>
+                <th>Name</th>
+                <th>Age</th>
+                <th>Gender</th>
+                <th>Course</th>
+                <th>Email</th>
+                <th>Action</th>
+            </tr>
+
+            <tr>
+                <td>Karthic</td>
+                <td>14</td>
+                <td>Male</td>
+                <td>CSE</td>
+                <td>karthic14@gmail.com</td>
+                <td>
+                    <button id="btndel" type="button" onclick="deleteItem(event)">
+                        Delete
+                    </button>
+                </td>
+            </tr>
+
+        </table>
+
+    </form>
+
+</div>
+
+<script>
+    var EnteredName = document.getElementById("name");
+    var EnteredAge = document.getElementById("age");
+    var EnteredCourse = document.getElementById("course");
+    var EnteredEmail = document.getElementById("email");
+    var table = document.getElementById("tbl2");
+
+    function save() {
+
+        var EnteredGender =
+            document.querySelector('input[name="Gender"]:checked');
+
+        var row = document.createElement("tr");
+
+        var putName = document.createElement("td");
+        putName.innerHTML = EnteredName.value;
+        row.append(putName);
+
+        var putAge = document.createElement("td");
+        putAge.innerHTML = EnteredAge.value;
+        row.append(putAge);
+
+        var putGender = document.createElement("td");
+
+        if (EnteredGender != null) {
+            putGender.innerHTML = EnteredGender.value;
+        } else {
+            putGender.innerHTML = "None";
+        }
+
+        row.append(putGender);
+
+        var putCourse = document.createElement("td");
+        putCourse.innerHTML = EnteredCourse.value;
+        row.append(putCourse);
+
+        var putEmail = document.createElement("td");
+        putEmail.innerHTML = EnteredEmail.value;
+        row.append(putEmail);
+
+        var submit = document.createElement("td");
+
+        submit.innerHTML =
+            "<button id='btndel' type='button' onclick='deleteItem(event)'>Delete</button>";
+
+        row.append(submit);
+
+        table.append(row);
+
+        EnteredName.value = "";
+        EnteredAge.value = "";
+        EnteredEmail.value = "";
+
+        if (EnteredGender != null) {
+            EnteredGender.checked = false;
+        }
+    }
+
+    function deleteItem(event) {
+        event.target.parentElement.remove();
+    }
+</script>
+
+
+</body>
+
+</html>

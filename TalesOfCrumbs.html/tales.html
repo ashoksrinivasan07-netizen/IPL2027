@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tales of Crumbs</title>
+    <link rel="icon" href="C:\Users\ashok\OneDrive\Documents\WhatsApp Image 2026-09-20 at 11.57.28 AM.jpeg">
+    <link rel="stylesheet" href="crumbs.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+    </head>
+<body>
+    <div class="navbar">
+        <h1>Tales Of Crumbs</h1>
+    </div>
+    <div class="container">
+        <div class="cake-container">
+            <h2>🍰 Layered Delight</h2>
+            <h5>Fresh Cream Cake</h5>
+            <p>A soft and fluffy sponge cake layered with rich, freshly whipped cream and delicate sweetness. Each bite melts gently in your mouth, creating a light and delightful experience. Topped with smooth cream and fresh fruits, our fresh cream cake is lovingly prepared to bring a touch of homemade warmth and sweetness to every celebration.</p>
+            <button onclick="deleteItem(event)">Delete</button>
+        </div>
+    </div>
+    <div class="popupoverlay"></div>
+    <div class="popup-box">
+        <h2>Wlecome</h2>
+        <form>
+        <input type="text" placeholder="Dessert Type " id="cake-order-input">
+        <input type="text" placeholder="Flavoure" id="cake-date-input">
+        <textarea type="text" placeholder="Short Description" id="cake-description-input"></textarea>
+        <button id="add-order">ADD</button>
+        <button id="cancel-order">CANCEL</button>
+    </form>
+    </div>
+    <button class="add-button" id="add-popup-button">+</button>
+
+</body>
+
+<script src="script.js"></script>
+</html>

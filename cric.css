@@ -1,0 +1,99 @@
+*{
+    padding:0%;
+    margin: 0%;
+}
+
+.one{
+    color:white;
+    background-color: black;
+    padding: 15px;
+}
+li{
+    color:grey;
+}
+ul,li{
+  display: inline;  
+}
+nav{
+    text-align: center;
+}
+
+h1:hover{
+    color:olive;
+    cursor:pointer;
+}
+li:hover{
+    color:white;
+    cursor:pointer;
+}
+.box{
+    display:inline-block;
+    border-color:black;
+    border-width: 2px;
+    border-style:solid;
+    width: 220px;
+}
+.dishes{
+    text-align: center;
+}
+.dishes{
+    margin-top: 30px;
+    margin-bottom:20px;
+}
+h4{
+    display:inline;
+    background-color: black;
+    color:white;
+    padding-top:2px;
+    padding-left:2px;
+    padding-right:2px;
+    
+}
+.box:hover{
+    cursor:pointer;
+    color:black;
+    background-color:rgb(87, 228, 193);
+
+}
+.contact{
+    
+    background-color: black;
+    color: white;
+    height:200px;
+
+    display: flex;
+    justify-content: center;   /* Horizontal center */
+    align-items: center;       /* Vertical center */
+    flex-direction: column;
+    text-align: center;
+    
+}
+input{
+    text-align:center;
+
+}
+table{
+    text-align:center;
+}
+tr,th,form{
+    text-align:center;
+}
+table{
+    margin: auto;
+}
+
+td{
+    padding: 8px;
+}
+
+input{
+    width: 180px;
+}
+a{
+    display:inline-block;
+    width: 500px;
+    padding: 4px;
+    background-color:yellow;
+    color:rgb(24, 22, 22);
+    margin-top:20px;
+}
